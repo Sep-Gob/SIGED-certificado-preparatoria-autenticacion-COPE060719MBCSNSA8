@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-COPE060719MBCSNSA8
+COPE060719MBCSNSA8
